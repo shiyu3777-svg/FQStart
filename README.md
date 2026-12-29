@@ -2,7 +2,7 @@
 
 简体中文 · [English](#english)
 
-番茄小说评论功能的非官方 LSPosed 模块。源码位于 `source/`，由 v2.0 APK 的 DEX 指令重建，可能与原始源码存在差异。发布包以 Release 附件为准。
+FQStart 是番茄小说社区功能的非官方 LSPosed 模块，旨在解决海外使用时评论内容和评论入口不显示的问题。源码位于 `source/`，由 v2.0 APK 的 DEX 指令重建，可能与原始源码存在差异。发布包以 Release 附件为准。
 
 ## 使用
 
@@ -14,14 +14,14 @@
 
 ## 风险与许可
 
-本项目与番茄小说及 LSPosed 无官方关联。模块可能导致应用异常，使用前请备份数据并遵守应用条款。MIT 许可仅适用于本项目原创部分的重建源码，第三方名称和代码的权利归其权利人所有。感谢 GPT-6.3 的协助。
+本项目与番茄小说及 LSPosed 无官方关联。模块可能导致应用异常，请仅在当地法律允许且符合应用条款的情况下使用，使用前备份数据。MIT 许可仅适用于本项目原创部分的重建源码，第三方名称和代码的权利归其权利人所有。感谢 GPT-6.3 的协助。
 
 ## English
 
-FQStart is an unofficial LSPosed module for Fanqie Reader comments. The source in `source/` was reconstructed from v2.0 DEX instructions and may differ from the original source.
+FQStart is an unofficial LSPosed module for the Fanqie Reader community feature. It is intended to address comments and comment entry points not appearing when using the app overseas. The source in `source/` was reconstructed from v2.0 DEX instructions and may differ from the original source.
 
 Install FQStart-v2.apk from Releases, enable it in LSPosed and scope it only to com.dragon.read. Force-stop and reopen the reader to check comments. Disable the module if problems occur.
 
 Build with JDK 17, Gradle 8.7 and Android SDK 35 using `gradle assembleDebug` in source. The Xposed API is compile-only. Debug builds use your local signing key and cannot directly replace the released installation. Binary equivalence has not been verified.
 
-This project has no official affiliation with Fanqie Reader or LSPosed. Back up data and observe the app terms. MIT applies only to original portions of the reconstructed source. Third-party rights remain with their owners. Thanks to GPT-6.3 for assistance.
+This project has no official affiliation with Fanqie Reader or LSPosed. Use only where permitted by local law and the app terms. Back up data before use. MIT applies only to original portions of the reconstructed source. Third-party rights remain with their owners. Thanks to GPT-6.3 for assistance.
