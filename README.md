@@ -1,0 +1,27 @@
+# FQStart
+
+简体中文 · [English](#english)
+
+番茄小说评论功能的非官方 LSPosed 模块。源码位于 `source/`，由 v2.0 APK 的 DEX 指令重建，可能与原始源码存在差异。发布包以 Release 附件为准。
+
+## 使用
+
+安装 Release 中的 FQStart-v2.apk，在 LSPosed 中启用并仅选择番茄小说（com.dragon.read），强行停止并重新打开番茄小说后检查评论区。版本变化可能导致失效。出现异常时停用模块并重启应用。
+
+## 构建
+
+使用 JDK 17、Gradle 8.7 和 Android SDK 35，在 source 目录运行 `gradle assembleDebug`。Xposed API 仅用于编译。构建产物使用本机调试签名，无法直接覆盖原签名的安装包。重建源码尚未验证与发布 APK 的二进制一致性。
+
+## 风险与许可
+
+本项目与番茄小说及 LSPosed 无官方关联。模块可能导致应用异常，使用前请备份数据并遵守应用条款。MIT 许可仅适用于本项目原创部分的重建源码，第三方名称和代码的权利归其权利人所有。感谢 GPT-6.3 的协助。
+
+## English
+
+FQStart is an unofficial LSPosed module for Fanqie Reader comments. The source in `source/` was reconstructed from v2.0 DEX instructions and may differ from the original source.
+
+Install FQStart-v2.apk from Releases, enable it in LSPosed and scope it only to com.dragon.read. Force-stop and reopen the reader to check comments. Disable the module if problems occur.
+
+Build with JDK 17, Gradle 8.7 and Android SDK 35 using `gradle assembleDebug` in source. The Xposed API is compile-only. Debug builds use your local signing key and cannot directly replace the released installation. Binary equivalence has not been verified.
+
+This project has no official affiliation with Fanqie Reader or LSPosed. Back up data and observe the app terms. MIT applies only to original portions of the reconstructed source. Third-party rights remain with their owners. Thanks to GPT-6.3 for assistance.
